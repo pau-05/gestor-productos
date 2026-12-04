@@ -1,0 +1,21 @@
+<div class="container mt-5">
+    <div class="row g-3">
+
+        @for (producto of productos; track producto.id) {
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <app-producto-item [producto]="producto" (agregar)="agregarProducto($event)">
+            </app-producto-item>
+        </div>
+
+        } @empty {
+        <p>No hay productos registrados.</p>
+        }
+
+    </div>
+
+    <div class="row g-3">
+        <app-carrito (eliminar)="eliminarProducto($event)" />
+        <app-resumen></app-resumen>
+    </div>
+</div>

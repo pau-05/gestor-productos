@@ -1,0 +1,16 @@
+<div class="container">
+    <div class="row g-3">
+        @for (lineaProducto of listaProductos; track lineaProducto.producto.id) {
+        <div class="card h-100 shadow-sm">
+            <img [src]="'assets/img/' + lineaProducto.producto.imagen" class="card-img-top" [alt]="lineaProducto.producto.nombre" />
+            <div class="card-body">
+                <h5 class="card-title">{{ lineaProducto.producto.nombre }}</h5>
+                <h6 class="card-subtitle mb-2 text-muted">{{ lineaProducto.producto.precio | currency: 'EUR' }}</h6>
+                <button class="btn btn-danger" (click)="alPulsarEliminar(lineaProducto.producto.id)">Eliminar</button>
+            </div>
+        </div>
+        } @empty {
+        <p>No hay productos en el carrito.</p>
+        }
+    </div>
+</div>

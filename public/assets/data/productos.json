@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nombre": "Auriculares inalámbricos",
+        "precio": 59.99,
+        "imagen": "auriculares.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Teclado mecánico",
+        "precio": 84.5,
+        "imagen": "teclado.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Ratón ergonómico",
+        "precio": 34.9,
+        "imagen": "raton.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Monitor 24 pulgadas",
+        "precio": 149,
+        "imagen": "monitor.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Webcam Full HD",
+        "precio": 45.95,
+        "imagen": "webcam.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Soporte para portátil",
+        "precio": 29.99,
+        "imagen": "soporte.jpg"
+    }
+]
