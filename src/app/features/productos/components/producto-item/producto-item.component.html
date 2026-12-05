@@ -1,8 +1,10 @@
 <div class="card h-100 shadow-sm">
-  <img [src]="'assets/img/' + producto.imagen" class="card-img-top" [alt]="producto.nombre" />
+  <div class="ratio"  style="--bs-aspect-ratio: 90%;">
+    <img [src]="'assets/img/' + producto.imagen" class="object-fit-cover" [alt]="producto.nombre" />
+  </div>
   <div class="card-body">
     <h5 class="card-title">{{ producto.nombre }}</h5>
     <h6 class="card-subtitle mb-2 text-muted">{{ producto.precio | currency: 'EUR' }}</h6>
-    <button class="btn btn-succes" (click)="alPulsarAgregar()">Agregar</button>
+    <button class=" btn btn-success" (click)="alPulsarAgregar()">Agregar</button>
   </div>
 </div>

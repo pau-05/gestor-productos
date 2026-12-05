@@ -2,10 +2,10 @@ import { ChangeDetectorRef, Component, EventEmitter, inject, OnDestroy, OnInit, 
 import { ProductosService } from '../../../../core/services/productos.service';
 import { Subscription } from 'rxjs';
 import { LineaProducto } from '../../../../core/models/linea-producto';
-import { CurrencyPipe, JsonPipe } from '@angular/common';
+import { CurrencyPipe } from '@angular/common';
 
 @Component({
-  imports: [CurrencyPipe, JsonPipe],
+  imports: [CurrencyPipe],
   selector: 'app-carrito',
   styleUrl: './carrito.component.scss',
   templateUrl: './carrito.component.html',

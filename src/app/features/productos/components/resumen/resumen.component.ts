@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, inject } from '@angular/core';
+import { ChangeDetectorRef, Component, inject, OnDestroy, OnInit } from '@angular/core';
 import { ProductosService } from '../../../../core/services/productos.service';
 import { Subscription } from 'rxjs';
 import { CurrencyPipe } from '@angular/common';
@@ -9,7 +9,7 @@ import { CurrencyPipe } from '@angular/common';
   styleUrl: './resumen.component.scss',
   templateUrl: './resumen.component.html',
 })
-export class ResumenComponent {
+export class ResumenComponent implements OnInit, OnDestroy {
   private productoService = inject(ProductosService);
   totalArticulos: number = 0;
   totalPedido: number = 0;
